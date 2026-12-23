@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //lab prblm easy
+       function Welcome(name) 
+       {
+        console.log ("Welcome" + name);
+        }
+
+        let greeting = Welcome("Shreya");
+
+        //lab prblm medium
+        const add = (a, b) => {
+        console.log (a + b);
+        }
+        add (10,20);
+
+        //create a calculator in js
+        function calculate(a,operator,b){
+
+            switch(operator){
+                case '+':
+                console.log(a+b);
+                case '-':
+                console.log(a-b);  
+                case '*':
+                console.log(a*b);    
+                case '/':
+                console.log(a/b);      
+            }
+        }
+
+        console.log(calculate(10, '+', 5));
+        console.log(calculate(10, '-', 5));
+        console.log(calculate(10, '*', 5));
+        console.log(calculate(10, '/', 5));
+
+      
+    </script>
+</body>
+</html>
